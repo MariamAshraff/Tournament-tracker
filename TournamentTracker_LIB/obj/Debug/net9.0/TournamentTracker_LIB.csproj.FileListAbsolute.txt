@@ -1,0 +1,12 @@
+C:\Users\VTE\Desktop\Backend\TournamentTracker\TournamentTracker_LIB\bin\Debug\net9.0\TournamentTracker_LIB.deps.json
+C:\Users\VTE\Desktop\Backend\TournamentTracker\TournamentTracker_LIB\bin\Debug\net9.0\TournamentTracker_LIB.dll
+C:\Users\VTE\Desktop\Backend\TournamentTracker\TournamentTracker_LIB\bin\Debug\net9.0\TournamentTracker_LIB.pdb
+C:\Users\VTE\Desktop\Backend\TournamentTracker\TournamentTracker_LIB\obj\Debug\net9.0\TournamentTracker_LIB.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\VTE\Desktop\Backend\TournamentTracker\TournamentTracker_LIB\obj\Debug\net9.0\TournamentTracker_LIB.AssemblyInfoInputs.cache
+C:\Users\VTE\Desktop\Backend\TournamentTracker\TournamentTracker_LIB\obj\Debug\net9.0\TournamentTracker_LIB.AssemblyInfo.cs
+C:\Users\VTE\Desktop\Backend\TournamentTracker\TournamentTracker_LIB\obj\Debug\net9.0\TournamentTracker_LIB.csproj.CoreCompileInputs.cache
+C:\Users\VTE\Desktop\Backend\TournamentTracker\TournamentTracker_LIB\obj\Debug\net9.0\TournamentTracker_LIB.dll
+C:\Users\VTE\Desktop\Backend\TournamentTracker\TournamentTracker_LIB\obj\Debug\net9.0\refint\TournamentTracker_LIB.dll
+C:\Users\VTE\Desktop\Backend\TournamentTracker\TournamentTracker_LIB\obj\Debug\net9.0\TournamentTracker_LIB.pdb
+C:\Users\VTE\Desktop\Backend\TournamentTracker\TournamentTracker_LIB\obj\Debug\net9.0\ref\TournamentTracker_LIB.dll
+C:\Users\VTE\Desktop\Backend\TournamentTracker\TournamentTracker_LIB\obj\Debug\net9.0\TournamentTracker_LIB.csproj.AssemblyReference.cache
